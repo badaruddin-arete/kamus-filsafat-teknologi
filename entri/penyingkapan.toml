@@ -1,0 +1,22 @@
+id = "penyingkapan"
+istilah = "penyingkapan"
+asal = { istilah = "Entbergen / Unverborgenheit", bahasa = "de" }
+definisi = "Menurut Heidegger, hal membuat sesuatu tampil dari ketersembunyiannya. Teknik modern dan technē Yunani sama-sama cara menyingkap, tetapi sifatnya berbeda."
+alasan = "\"Singkap\" berarti membuka penutup. Dalam \"Unverborgenheit\" (ketaksembunyian), awalan \"Un-\" meniadakan \"Verborgenheit\" (ketersembunyian), dan \"ent-\" pada \"Entbergen\" menunjuk pelepasan dari yang menutupi. Gambaran membuka penutup itu lebih terbawa oleh \"penyingkapan\" daripada oleh \"pengungkapan\"."
+yang_hilang = "Heidegger menghubungkan penyingkapan dengan kebenaran (alētheia, \"ketaksembunyian\"). Hubungan itu tidak terbaca dalam \"penyingkapan\"; bahasa Indonesia tidak punya kata yang sekaligus berarti kebenaran dan membuka penutup."
+ditolak = [
+  { padanan = "pengungkapan", alasan = "Dalam bahasa Indonesia lebih dekat ke mengatakan atau mengemukakan, sehingga tindakan berpindah ke pembicara, bukan pada hal yang tampil." },
+  { padanan = "pembukaan", alasan = "Terlalu umum dan tidak membawa unsur penutup yang dibuang." },
+]
+terkait = ["pembingkaian", "tekne", "cadangan-siaga", "keterlepasan"]
+
+[[rujukan]]
+sumber = "heidegger-1977"
+status = "belum"
+
+[kbbi]
+lema = "singkap"
+status = "ada"
+diperiksa = "2026-11-11"
+bukti = "https://kbbi.kemendikdasmen.go.id/entri/singkap"
+catatan = "\"Singkap\" tercatat dengan makna \"buka\"."

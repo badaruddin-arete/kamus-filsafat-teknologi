@@ -1,0 +1,21 @@
+id = "proyeksi-organ"
+istilah = "proyeksi organ"
+asal = { istilah = "Organprojektion", bahasa = "de" }
+definisi = "Menurut Kapp, alat dan mesin adalah proyeksi organ dan fungsi tubuh manusia ke luar; palu berasal dari kepalan tangan, telegraf dari saraf. Kapp sering dipandang sebagai salah satu yang pertama memakai istilah \"filsafat teknik\"."
+alasan = "\"Proyeksi\" adalah serapan yang sudah dikenal dalam psikologi dan geometri, dan maknanya \"melemparkan ke luar\" cocok."
+yang_hilang = "Makna Kapp, melemparkan organ ke dalam benda, tidak terbawa oleh katanya, dan pembaca yang mengenal makna psikologi (mekanisme pertahanan diri) bisa tersesat ke arah itu."
+ditolak = [
+  { padanan = "perpanjangan tubuh", alasan = "Lebih akrab, tetapi lebih ke McLuhan daripada Kapp." },
+]
+terkait = ["artefak", "teknik"]
+
+[[rujukan]]
+sumber = "kapp-1877"
+status = "belum"
+
+[kbbi]
+lema = "proyeksi"
+status = "ada"
+diperiksa = "2026-11-11"
+bukti = "https://kbbi.kemendikdasmen.go.id/entri/proyeksi"
+catatan = "\"Proyeksi\" tercatat dengan tiga makna: gambar benda yang dibuat rata; perkiraan keadaan masa depan dari data sekarang; dan mekanisme pertahanan diri dalam psikologi. Makna Kapp tidak tercatat."

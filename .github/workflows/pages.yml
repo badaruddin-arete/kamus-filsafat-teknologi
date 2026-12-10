@@ -1,0 +1,52 @@
+name: pages
+
+# Memvalidasi, menguji, membangun, lalu menerbitkan situs dan dataset ke GitHub Pages.
+# Aktifkan dulu lewat Settings > Pages > Source: GitHub Actions.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Penerbitan yang sedang berjalan dibiarkan selesai; antrean berikutnya menunggu.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  bangun:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Periksa format
+        run: deno fmt --check
+      - name: Periksa mutu
+        run: deno lint
+      - name: Periksa kamus (entri, sumber, rujukan silang)
+        run: deno task cek
+      - name: Uji
+        run: deno task uji
+      - name: Bangun situs dan dataset
+        run: deno task bangun
+      - name: Pastikan situs dan dataset ada
+        run: test -s _site/index.html && test -s _site/kamus-filsafat-teknologi.json
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+  terbitkan:
+    needs: bangun
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

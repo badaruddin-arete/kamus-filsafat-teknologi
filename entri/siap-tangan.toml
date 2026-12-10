@@ -1,0 +1,26 @@
+id = "siap-tangan"
+istilah = "siap-tangan"
+asal = { istilah = "zuhanden", bahasa = "de" }
+definisi = "Cara perkakas hadir ketika dipakai tanpa dipikirkan, misalnya palu saat memalu. Hanya ketika palu rusak atau hilang ia tampil sebagai benda yang dipandang (vorhanden). Heidegger memakai istilah ini dalam Sein und Zeit, dan Ihde kemudian meminjamnya untuk membahas hubungan manusia dengan teknologi."
+alasan = "\"Siap-tangan\" mengikuti \"zu-handen\" (\"di tangan\") secara harfiah dan tetap bernada praktis."
+yang_hilang = "\"Siap pakai\" yang lebih akrab sudah berarti barang jadi dan produk instan, sehingga ironisnya menyerupai pola perangkat yang justru dikritik Borgmann. Kata \"tangan\" juga bermakna kiasan kekuasaan dan perintah, yang tidak dimaksud Heidegger di sini."
+ditolak = [
+  { padanan = "siap pakai", alasan = "Dalam bahasa Indonesia berarti barang yang sudah jadi dan langsung digunakan; pemakaian Heidegger tidak tentang jadi atau tidaknya, melainkan tentang keterlibatan yang tidak terasa." },
+  { padanan = "terjangkau tangan", alasan = "Mengingatkan pada harga dan jarak, bukan cara hadir." },
+]
+terkait = ["perantaraan", "dunia-kehidupan", "perangkat"]
+
+[[rujukan]]
+sumber = "heidegger-1927"
+status = "belum"
+
+[[rujukan]]
+sumber = "ihde-1990"
+status = "belum"
+
+[kbbi]
+lema = "tangan"
+status = "ada"
+diperiksa = "2026-11-11"
+bukti = "https://kbbi.kemendikdasmen.go.id/entri/tangan"
+catatan = "\"Tangan\" tercatat juga secara kiasan sebagai kekuasaan dan perintah, yang tidak dimaksud Heidegger di sini."

@@ -1,0 +1,21 @@
+id = "dilema-collingridge"
+istilah = "dilema Collingridge"
+asal = { istilah = "Collingridge dilemma", bahasa = "en" }
+definisi = "Kesulitan mengendalikan teknologi menurut Collingridge: pada tahap awal dampaknya belum diketahui sehingga sulit menentukan pengendalian, sedangkan pada tahap lanjut dampaknya sudah jelas tetapi teknologinya telanjur tertanam dan sulit diubah."
+alasan = "Nama diri tidak diterjemahkan. \"Dilema\" sudah mapan dalam bahasa Indonesia."
+yang_hilang = "Nama diri nyaris tidak kehilangan makna; keterbatasannya ada pada isi. Contoh-contoh Collingridge berasal dari zamannya (buku terbit 1980), sehingga perlu dipindahkan dengan hati-hati ke keadaan sekarang."
+ditolak = [
+  { padanan = "dilema pengendalian", alasan = "Parafrasa deskriptif yang melepas nama Collingridge, sehingga istilah tidak lagi bisa ditelusuri ke sumbernya dan terbaca sebagai nama umum bagi setiap kesulitan mengatur teknologi." },
+]
+terkait = ["teknologi-otonom", "tidur-berjalan-teknologis", "prinsip-tanggung-jawab"]
+
+[[rujukan]]
+sumber = "collingridge-1980"
+status = "belum"
+
+[kbbi]
+lema = "dilema"
+status = "ada"
+diperiksa = "2026-11-11"
+bukti = "https://kbbi.kemendikdasmen.go.id/entri/dilema"
+catatan = "\"Dilema\" tercatat sebagai situasi sulit yang mengharuskan memilih antara dua kemungkinan yang sama-sama tidak menyenangkan; maknanya cocok dengan maksud Collingridge."

@@ -1,0 +1,326 @@
+# Daftar pustaka. Status "belum" berarti data buku belum dicocokkan ke katalog
+# penerbit; "katalog" berarti sudah, dengan tautan bukti dan tanggal.
+
+[[sumber]]
+kunci = "borgmann-1984"
+penulis = ["Albert Borgmann"]
+tahun = 1984
+judul = "Technology and the Character of Contemporary Life: A Philosophical Inquiry"
+jenis = "buku"
+bahasa = "en"
+penerbit = "University of Chicago Press"
+kota = "Chicago"
+isbn = "978-0-226-06628-8"
+status = "katalog"
+bukti = "https://archive.org/details/technologycharac0000borg"
+diperiksa = "2026-11-10"
+catatan = "Dicocokkan pada katalog Internet Archive (2026-11-10): judul, penerbit, kota, tahun, dan ISBN 0226066282. ISBN edisi elektronik 978-0-226-16358-1 dari etalase toko daring tidak dipakai."
+
+[[sumber]]
+kunci = "heidegger-1977"
+penulis = ["Martin Heidegger"]
+tahun = 1977
+judul = "The Question Concerning Technology and Other Essays"
+jenis = "buku"
+bahasa = "en"
+penerjemah = ["William Lovitt"]
+penerbit = "Harper & Row"
+kota = "New York"
+isbn = "978-0-06-131969-3"
+terbit_asli = 1954
+status = "belum"
+catatan = "Data berasal dari laporan pemeriksaan Badar (2026-11-10) dan belum dicocokkan ulang ke halaman penerbit atau katalog. Esai Die Frage nach der Technik terbit pertama dalam bahasa Jerman pada 1954; yang dirujuk terjemahan Lovitt."
+
+[[sumber]]
+kunci = "heidegger-1927"
+penulis = ["Martin Heidegger"]
+tahun = 1927
+judul = "Sein und Zeit"
+jenis = "buku"
+bahasa = "de"
+penerbit = "Max Niemeyer"
+kota = "Halle"
+status = "belum"
+catatan = "Data berasal dari laporan pemeriksaan Badar (2026-11-10) dan belum dicocokkan ulang ke halaman penerbit atau katalog. Edisi asli 1927 tidak punya ISBN; edisi yang dipakai entri belum ditentukan."
+
+[[sumber]]
+kunci = "heidegger-1966"
+penulis = ["Martin Heidegger"]
+tahun = 1966
+judul = "Discourse on Thinking"
+jenis = "buku"
+bahasa = "en"
+penerjemah = ["John M. Anderson", "E. Hans Freund"]
+penerbit = "Harper & Row"
+kota = "New York"
+isbn = "978-0-06-090438-8"
+terbit_asli = 1959
+status = "belum"
+catatan = "Data berasal dari laporan pemeriksaan Badar (2026-11-10) dan belum dicocokkan ulang ke halaman penerbit atau katalog. Terjemahan atas Gelassenheit (1959)."
+
+[[sumber]]
+kunci = "ihde-1990"
+penulis = ["Don Ihde"]
+tahun = 1990
+judul = "Technology and the Lifeworld: From Garden to Earth"
+jenis = "buku"
+bahasa = "en"
+penerbit = "Indiana University Press"
+kota = "Bloomington"
+isbn = "978-0-253-20560-5"
+status = "belum"
+catatan = "Data berasal dari laporan pemeriksaan Badar (2026-11-10) dan belum dicocokkan ulang ke halaman penerbit atau katalog. ISBN ini paperback."
+
+[[sumber]]
+kunci = "verbeek-2005"
+penulis = ["Peter-Paul Verbeek"]
+tahun = 2005
+judul = "What Things Do: Philosophical Reflections on Technology, Agency, and Design"
+jenis = "buku"
+bahasa = "en"
+penerjemah = ["Robert P. Crease"]
+penerbit = "Pennsylvania State University Press"
+kota = "University Park"
+isbn = "978-0-271-02540-7"
+status = "belum"
+catatan = "Data berasal dari laporan pemeriksaan Badar (2026-11-10) dan belum dicocokkan ulang ke halaman penerbit atau katalog. ISBN ini paperback; hardcover 978-0-271-02539-1."
+
+[[sumber]]
+kunci = "feenberg-1999"
+penulis = ["Andrew Feenberg"]
+tahun = 1999
+judul = "Questioning Technology"
+jenis = "buku"
+bahasa = "en"
+penerbit = "Routledge"
+kota = "London"
+isbn = "978-0-415-19755-7"
+status = "katalog"
+bukti = "https://www.routledge.com/Questioning-Technology/Feenberg/p/book/9780415197557"
+diperiksa = "2026-11-10"
+catatan = "Dicocokkan pada halaman bukti (halaman penerbit): judul, penerbit, tahun, dan ISBN. Kota tidak tercantum di halaman itu, jadi tidak diperiksa."
+
+[[sumber]]
+kunci = "winner-1977"
+penulis = ["Langdon Winner"]
+tahun = 1977
+judul = "Autonomous Technology: Technics-out-of-Control as a Theme in Political Thought"
+jenis = "buku"
+bahasa = "en"
+penerbit = "MIT Press"
+kota = "Cambridge, MA"
+isbn = "978-0-262-23078-0"
+status = "belum"
+catatan = "Data berasal dari laporan pemeriksaan Badar (2026-11-10) dan belum dicocokkan ulang ke halaman penerbit atau katalog. ISBN ini hardcover 1977."
+
+[[sumber]]
+kunci = "winner-1980"
+penulis = ["Langdon Winner"]
+tahun = 1980
+judul = "Do Artifacts Have Politics?"
+jenis = "artikel"
+bahasa = "en"
+wadah = "Daedalus"
+jilid = "109"
+nomor = "1"
+halaman = "121-136"
+status = "belum"
+catatan = "Data berasal dari laporan pemeriksaan Badar (2026-11-10) dan belum dicocokkan ulang ke halaman penerbit atau katalog. Daedalus 109(1), Winter 1980; artikel jurnal, tanpa ISBN atau DOI (JSTOR 20024652)."
+
+[[sumber]]
+kunci = "winner-1986"
+penulis = ["Langdon Winner"]
+tahun = 1986
+judul = "The Whale and the Reactor: A Search for Limits in an Age of High Technology"
+jenis = "buku"
+bahasa = "en"
+penerbit = "University of Chicago Press"
+kota = "Chicago"
+isbn = "978-0-226-90210-4"
+status = "katalog"
+bukti = "https://archive.org/details/whalereactorsear00winn"
+diperiksa = "2026-11-10"
+catatan = "Dicocokkan pada halaman bukti (katalog Internet Archive): judul, penerbit, tahun, dan ISBN. Penerbit dan kota tercantum di halaman itu."
+
+[[sumber]]
+kunci = "joerges-1999"
+penulis = ["Bernward Joerges"]
+tahun = 1999
+judul = "Do Politics Have Artefacts?"
+jenis = "artikel"
+bahasa = "en"
+wadah = "Social Studies of Science"
+jilid = "29"
+nomor = "3"
+halaman = "411-431"
+doi = "10.1177/030631299029003004"
+status = "belum"
+catatan = "Data berasal dari laporan pemeriksaan Badar (2026-11-10) dan belum dicocokkan ulang ke halaman penerbit atau katalog."
+
+[[sumber]]
+kunci = "gibson-1979"
+penulis = ["James J. Gibson"]
+tahun = 1979
+judul = "The Ecological Approach to Visual Perception"
+jenis = "buku"
+bahasa = "en"
+penerbit = "Houghton Mifflin"
+kota = "Boston"
+isbn = "978-0-395-27049-3"
+status = "belum"
+catatan = "Data berasal dari laporan pemeriksaan Badar (2026-11-10) dan belum dicocokkan ulang ke halaman penerbit atau katalog."
+
+[[sumber]]
+kunci = "norman-1988"
+penulis = ["Donald A. Norman"]
+tahun = 1988
+judul = "The Psychology of Everyday Things"
+jenis = "buku"
+bahasa = "en"
+penerbit = "Basic Books"
+kota = "New York"
+isbn = "978-0-465-06709-1"
+status = "katalog"
+bukti = "https://www.hachettebookgroup.com/titles/don-norman/the-psychology-of-everyday-things/9780465067091/"
+diperiksa = "2026-11-10"
+catatan = "Dicocokkan pada halaman bukti (halaman penerbit): judul, penerbit, tahun, dan ISBN. Kota tidak tercantum di halaman itu. Edisi berikutnya berjudul The Design of Everyday Things."
+
+[[sumber]]
+kunci = "latour-1999"
+penulis = ["Bruno Latour"]
+tahun = 1999
+judul = "Pandora's Hope: Essays on the Reality of Science Studies"
+jenis = "buku"
+bahasa = "en"
+penerbit = "Harvard University Press"
+kota = "Cambridge, MA"
+isbn = "978-0-674-65336-8"
+status = "katalog"
+bukti = "https://www.hup.harvard.edu/books/9780674653368"
+diperiksa = "2026-11-10"
+catatan = "Dicocokkan pada halaman bukti (halaman penerbit): judul, penerbit, tahun, dan ISBN. ISBN ini edisi paperback; kota tidak tercantum di halaman itu."
+
+[[sumber]]
+kunci = "latour-2005"
+penulis = ["Bruno Latour"]
+tahun = 2005
+judul = "Reassembling the Social: An Introduction to Actor-Network-Theory"
+jenis = "buku"
+bahasa = "en"
+penerbit = "Oxford University Press"
+kota = "Oxford"
+isbn = "978-1-383-03965-8"
+status = "katalog"
+bukti = "https://academic.oup.com/book/52349"
+diperiksa = "2026-11-10"
+catatan = "Dicocokkan pada halaman bukti (halaman penerbit): judul, penerbit, tahun, dan ISBN. ISBN ini edisi daring; ISBN cetak 978-0-19-925604-4 dilaporkan Badar tetapi belum dibuka. Kota tidak tercantum di halaman itu."
+
+[[sumber]]
+kunci = "pinch-bijker-1984"
+penulis = ["Trevor J. Pinch", "Wiebe E. Bijker"]
+tahun = 1984
+judul = "The Social Construction of Facts and Artefacts: Or How the Sociology of Science and the Sociology of Technology Might Benefit Each Other"
+jenis = "artikel"
+bahasa = "en"
+wadah = "Social Studies of Science"
+jilid = "14"
+nomor = "3"
+halaman = "399-441"
+doi = "10.1177/030631284014003004"
+status = "belum"
+catatan = "Data berasal dari laporan pemeriksaan Badar (2026-11-10) dan belum dicocokkan ulang ke halaman penerbit atau katalog."
+
+[[sumber]]
+kunci = "collingridge-1980"
+penulis = ["David Collingridge"]
+tahun = 1980
+judul = "The Social Control of Technology"
+jenis = "buku"
+bahasa = "en"
+penerbit = "Frances Pinter"
+kota = "London"
+isbn = "978-0-903-80472-1"
+status = "belum"
+catatan = "Data berasal dari laporan pemeriksaan Badar (2026-11-10) dan belum dicocokkan ulang ke halaman penerbit atau katalog. Ada edisi St. Martin's Press, New York (978-0-312-73168-7)."
+
+[[sumber]]
+kunci = "simondon-1958"
+penulis = ["Gilbert Simondon"]
+tahun = 1958
+judul = "Du mode d'existence des objets techniques"
+jenis = "buku"
+bahasa = "fr"
+penerbit = "Aubier"
+kota = "Paris"
+status = "belum"
+catatan = "Data berasal dari laporan pemeriksaan Badar (2026-11-10) dan belum dicocokkan ulang ke halaman penerbit atau katalog. Edisi 1958 tidak punya ISBN; edisi Aubier 2012 berISBN 978-2-7007-0428-0."
+
+[[sumber]]
+kunci = "ellul-1964"
+penulis = ["Jacques Ellul"]
+tahun = 1964
+judul = "The Technological Society"
+jenis = "buku"
+bahasa = "en"
+penerjemah = ["John Wilkinson"]
+penerbit = "Alfred A. Knopf"
+kota = "New York"
+isbn = "978-0-394-44803-9"
+terbit_asli = 1954
+status = "belum"
+catatan = "Halaman archive.org yang dibuka (2026-11-10) mencantumkan Vintage Books, New York, 1964, tanpa ISBN dan tanpa penerjemah; entri ini menulis Alfred A. Knopf. Penerbit dan ISBN Knopf dilaporkan Badar dan belum dicocokkan. Terjemahan atas La Technique ou l'enjeu du siecle (1954)."
+
+[[sumber]]
+kunci = "kapp-1877"
+penulis = ["Ernst Kapp"]
+tahun = 1877
+judul = "Grundlinien einer Philosophie der Technik"
+jenis = "buku"
+bahasa = "de"
+penerbit = "George Westermann"
+kota = "Braunschweig"
+status = "belum"
+catatan = "Data berasal dari laporan pemeriksaan Badar (2026-11-10) dan belum dicocokkan ulang ke halaman penerbit atau katalog. Edisi asli 1877 tidak punya ISBN."
+
+[[sumber]]
+kunci = "illich-1973"
+penulis = ["Ivan Illich"]
+tahun = 1973
+judul = "Tools for Conviviality"
+jenis = "buku"
+bahasa = "en"
+penerbit = "Harper & Row"
+kota = "New York"
+isbn = "978-0-06-012138-9"
+status = "belum"
+catatan = "Data berasal dari laporan pemeriksaan Badar (2026-11-10) dan belum dicocokkan ulang ke halaman penerbit atau katalog."
+
+[[sumber]]
+kunci = "jonas-1979"
+penulis = ["Hans Jonas"]
+tahun = 1979
+judul = "Das Prinzip Verantwortung: Versuch einer Ethik für die technologische Zivilisation"
+jenis = "buku"
+bahasa = "de"
+penerbit = "Insel"
+kota = "Frankfurt am Main"
+isbn = "978-3-458-04907-4"
+status = "belum"
+catatan = "Data berasal dari laporan pemeriksaan Badar (2026-11-10) dan belum dicocokkan ulang ke halaman penerbit atau katalog."
+
+[[sumber]]
+kunci = "ricoeur-2006"
+penulis = ["Paul Ricoeur"]
+tahun = 2006
+judul = "On Translation"
+jenis = "buku"
+bahasa = "en"
+penerjemah = ["Eileen Brennan"]
+penerbit = "Routledge"
+kota = "London"
+isbn = "978-0-415-35778-4"
+terbit_asli = 2004
+status = "katalog"
+bukti = "https://www.routledge.com/On-Translation/Ricoeur/p/book/9780415357784"
+diperiksa = "2026-11-10"
+catatan = "Dicocokkan pada halaman penerbit (2026-11-10): judul, penerbit, dan ISBN. Tanggal rilis di halaman itu 2006-10-17, tetapi hak ciptanya tertulis 2007, jadi tahun 2006 perlu dikonfirmasi dari edisi yang dirujuk. Nama Eileen Brennan muncul di judul halaman tanpa keterangan peran; sebagai penerjemah belum dipastikan. Terjemahan atas Sur la traduction (2004)."

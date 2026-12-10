@@ -1,0 +1,26 @@
+id = "afordansi"
+istilah = "afordansi"
+asal = { istilah = "affordance", bahasa = "en" }
+definisi = "Menurut Gibson, apa yang disediakan lingkungan bagi makhluk yang hidup di dalamnya; lantai, misalnya, menyediakan pijakan. Norman membawa gagasan itu ke desain benda sehari-hari, yaitu isyarat pada sebuah benda tentang cara memakainya."
+alasan = "Dipertahankan sebagai serapan karena Gibson sendiri menciptakan kata baru dari kata kerja \"afford\", dan bahasa Indonesia tidak punya padanan yang netral. Bentuk \"afordansi\" mengikuti pola serapan -ance menjadi -ansi, seperti \"relevance\" menjadi \"relevansi\"."
+yang_hilang = "\"Afford\" bermakna menyediakan sekaligus mampu membeli. Padanan yang tampak paling jelas, \"keterjangkauan\", berarti mampu dibeli dan justru menyesatkan. Pemakaian Gibson (sifat lingkungan yang ada terlepas dari pengamat) dan Norman (isyarat yang tampak bagi pemakai) juga berbeda, dan satu kata Indonesia tidak sanggup memuat keduanya."
+ditolak = [
+  { padanan = "keterjangkauan", alasan = "Dalam bahasa Indonesia berarti dapat dibeli atau dicapai, sehingga maknanya bergeser ke harga, bukan ke apa yang disediakan lingkungan. Kawan palsu." },
+  { padanan = "daya sedia", alasan = "Rekaan yang belum dikenal dan tidak menunjukkan hubungan dengan makhluk pemakainya." },
+]
+terkait = ["perantaraan", "kode-teknis"]
+
+[[rujukan]]
+sumber = "gibson-1979"
+status = "belum"
+
+[[rujukan]]
+sumber = "norman-1988"
+status = "belum"
+
+[kbbi]
+lema = "afordansi"
+status = "tidak-ada"
+diperiksa = "2026-11-10"
+bukti = "https://kbbi.kemendikdasmen.go.id/entri/afordansi"
+catatan = "KBBI VI Daring belum mencatat kata ini, sehingga \"afordansi\" merupakan serapan baru."
