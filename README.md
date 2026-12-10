@@ -1,5 +1,7 @@
 # Kamus Filsafat Teknologi: padanan Indonesia yang bisa dipertanggungjawabkan
 
+[![DOI](https://zenodo.org/badge/github/1452471394.svg)](https://doi.org/10.5281/zenodo.25037165)
+
 ![tests](https://github.com/badaruddin-arete/kamus-filsafat-teknologi/actions/workflows/tests.yml/badge.svg)
 
 Bisakah istilah filsafat teknologi dialihkan ke bahasa Indonesia tanpa kehilangan maknanya? Dan
