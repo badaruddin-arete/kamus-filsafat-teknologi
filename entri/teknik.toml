@@ -1,0 +1,26 @@
+id = "teknik"
+istilah = "teknik"
+asal = { istilah = "Technik", bahasa = "de" }
+definisi = "Dalam tradisi Jerman dan Prancis, keseluruhan cara, perlengkapan, dan susunan yang dipakai manusia untuk menguasai keadaannya. Bagi Ellul (la technique), teknik adalah totalitas cara yang rasional dan efisien yang menembus semua bidang hidup, bukan hanya mesin. Heidegger memakai Technik untuk wilayah yang kemudian ia coba pahami lewat Gestell."
+alasan = "\"Teknik\" dipertahankan karena sudah akrab dan kata ini memang dekat dengan etimologi Yunani technē. Perbedaan dengan teknologi dijaga: teknik adalah cara dan susunannya, teknologi adalah pembicaraan tentang atau kumpulan perangkatnya."
+yang_hilang = "Cakupan Ellul yang sangat luas, termasuk birokrasi dan propaganda, tidak terbayang dari katanya. Makna pertama di KBBI, yang mendekati engineering, menarik pembaca ke arah yang lebih sempit."
+ditolak = [
+  { padanan = "tata cara", alasan = "Menghilangkan hubungan dengan mesin dan perlengkapan." },
+  { padanan = "rekayasa", alasan = "Dalam bahasa Indonesia condong ke engineering, bukan ke seluruh cara hidup yang ditata secara efisien." },
+]
+terkait = ["teknologi", "tekne", "pembingkaian", "konkretisasi", "proyeksi-organ", "teknologi-otonom"]
+
+[[rujukan]]
+sumber = "ellul-1964"
+status = "belum"
+
+[[rujukan]]
+sumber = "heidegger-1977"
+status = "belum"
+
+[kbbi]
+lema = "teknik"
+status = "ada"
+diperiksa = "2026-11-11"
+bukti = "https://kbbi.kemendikdasmen.go.id/entri/teknik"
+catatan = "\"Teknik\" tercatat dengan tiga makna: pengetahuan dan kepandaian membuat sesuatu yang berkaitan dengan hasil industri (bangunan, mesin); cara membuat atau melakukan sesuatu yang berkaitan dengan seni; dan metode atau sistem mengerjakan sesuatu. Makna pertama mendekati engineering."

@@ -1,0 +1,21 @@
+id = "kode-teknis"
+istilah = "kode teknis"
+asal = { istilah = "technical code", bahasa = "en" }
+definisi = "Menurut Feenberg, aturan yang menerjemahkan tuntutan sosial, misalnya kepentingan, nilai, atau kekuasaan, menjadi spesifikasi rancangan. Karena kode itu bisa berubah, teknologi tidak bersifat tunggal atau tak terelakkan."
+alasan = "\"Kode\" dipertahankan karena Feenberg memakainya dalam arti aturan dan konvensi, bukan program."
+yang_hilang = "Pembaca yang langsung memikirkan sandi atau kode program bisa mengira yang dimaksud adalah rahasia atau urusan teknis semata, padahal kode dalam pengertian Feenberg adalah aturan yang dapat dibaca dan diperdebatkan."
+ditolak = [
+  { padanan = "sandi teknis", alasan = "Mengesankan rahasia, padahal kode ini justru dapat dibaca dan diubah." },
+]
+terkait = ["artefak", "politik-artefak", "kelenturan-tafsir", "afordansi", "konstruksi-sosial-teknologi"]
+
+[[rujukan]]
+sumber = "feenberg-1999"
+status = "belum"
+
+[kbbi]
+lema = "kode"
+status = "ada"
+diperiksa = "2026-11-11"
+bukti = "https://kbbi.kemendikdasmen.go.id/entri/kode"
+catatan = "\"Kode\" tercatat dengan empat makna: tanda yang disepakati untuk maksud tertentu (sandi); kumpulan peraturan yang bersistem; kumpulan prinsip yang bersistem; dan aturan transformasi data dalam komputer. Makna kedua dan ketiga cukup dekat dengan Feenberg."

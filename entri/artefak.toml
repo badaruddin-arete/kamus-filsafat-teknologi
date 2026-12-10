@@ -1,0 +1,26 @@
+id = "artefak"
+istilah = "artefak"
+asal = { istilah = "artifact", bahasa = "en" }
+definisi = "Benda buatan manusia. Menurut Winner, benda buatan bisa memuat tatanan sosial dan kekuasaan lewat rancangan atau susunannya, sehingga tidak boleh dipandang netral."
+alasan = "\"Artefak\" adalah serapan yang sudah dipakai di arkeologi dan antropologi, sehingga pembaca mengenalinya sebagai benda hasil buatan."
+yang_hilang = "Kesan benda lama tetap kuat karena kata ini paling sering muncul dalam arkeologi. Makna kedua di KBBI cukup dekat dengan pemakaian Winner, tetapi contohnya perkakas dan senjata, bukan jembatan, jalan layang, atau perangkat lunak."
+ditolak = [
+  { padanan = "benda buatan", alasan = "Wajar, tetapi terlalu umum dan tidak membawa pemakaian istilah teknis." },
+  { padanan = "produk", alasan = "Menggeser perhatian ke pasar, padahal yang dibahas adalah makna benda." },
+]
+terkait = ["politik-artefak", "teknologi", "kode-teknis", "konkretisasi", "proyeksi-organ"]
+
+[[rujukan]]
+sumber = "winner-1980"
+status = "belum"
+
+[[rujukan]]
+sumber = "verbeek-2005"
+status = "belum"
+
+[kbbi]
+lema = "artefak"
+status = "ada"
+diperiksa = "2026-11-10"
+bukti = "https://kbbi.kemendikdasmen.go.id/entri/artefak"
+catatan = "Dua makna tercatat: benda-benda yang menunjukkan kecakapan kerja manusia, terutama dari masa lalu, yang ditemukan lewat penggalian arkeologi; dan benda hasil kecerdasan manusia, seperti perkakas dan senjata."

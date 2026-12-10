@@ -1,0 +1,21 @@
+id = "keramahan-linguistik"
+istilah = "keramahan linguistik"
+asal = { istilah = "hospitalité langagière", bahasa = "fr" }
+definisi = "Menurut Ricoeur, sikap penerjemah yang menerima bahasa asing sebagai tamu: mengakui bahwa penerjemahan tidak pernah sempurna dan ada yang hilang, tanpa menyerah pada kesenjangan itu. Gagasan ini menjadi pegangan kamus ini."
+alasan = "\"Keramahan\" menjaga gambaran tamu dan tuan rumah. \"Linguistik\" dipertahankan agar jelas yang dimaksud adalah bahasa."
+yang_hilang = "\"Hospitalité\" dalam bahasa Prancis menunjuk ke etika menerima tamu asing, dan Ricoeur mengalihkannya ke bahasa. \"Keramahan\" menjaga gambaran itu, tetapi pemakaiannya untuk bahasa tergolong baru dan belum lazim."
+ditolak = [
+  { padanan = "keramahtamahan berbahasa", alasan = "Lebih panjang dan terdengar seperti sopan santun berbicara." },
+]
+terkait = ["perantaraan"]
+
+[[rujukan]]
+sumber = "ricoeur-2006"
+status = "belum"
+
+[kbbi]
+lema = "ramah"
+status = "ada"
+diperiksa = "2026-11-11"
+bukti = "https://kbbi.kemendikdasmen.go.id/entri/ramah"
+catatan = "\"Ramah\" tercatat sebagai baik hati dan manis tutur kata, aman bagi lingkungan, dan mudah digunakan; makna menerima tamu asing, yang dipakai Ricoeur, tidak tercatat."

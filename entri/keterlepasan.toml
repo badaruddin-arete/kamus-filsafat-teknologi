@@ -1,0 +1,22 @@
+id = "keterlepasan"
+istilah = "keterlepasan"
+asal = { istilah = "Gelassenheit", bahasa = "de" }
+definisi = "Dalam karya Heidegger yang lebih akhir, sikap yang memungkinkan manusia memakai perangkat teknis tanpa dikuasai olehnya: berkata ya dan sekaligus tidak kepada dunia teknis. Heidegger menawarkannya sebagai jalan keluar dari cara pandang pembingkaian."
+alasan = "\"Keterlepasan\" menangkap sikap membiarkan dan tidak melekat, tanpa menolak teknologi. Ini usulan kamus, bukan padanan baku."
+yang_hilang = "Gelassenheit berakar dalam tradisi mistik Jerman, yaitu menyerahkan diri kepada Tuhan, dan Heidegger mengubahnya. Dalam bahasa Indonesia, kata yang paling dekat bernada religius atau pasrah, padahal bukan itu yang dimaksud Heidegger."
+ditolak = [
+  { padanan = "kepasrahan", alasan = "Dalam bahasa Indonesia sehari-hari condong ke menyerah dan fatalisme." },
+  { padanan = "ketenangan", alasan = "Menggeser ke suasana batin dan kehilangan hubungan dengan teknologi." },
+]
+terkait = ["pembingkaian", "penyingkapan"]
+
+[[rujukan]]
+sumber = "heidegger-1966"
+status = "belum"
+
+[kbbi]
+lema = "lepas"
+status = "ada"
+diperiksa = "2026-11-11"
+bukti = "https://kbbi.kemendikdasmen.go.id/entri/lepas"
+catatan = "\"Lepas\" tercatat antara lain sebagai bebas dari ikatan dan tidak ada sangkut pautnya lagi, yang dekat dengan sikap tidak melekat."

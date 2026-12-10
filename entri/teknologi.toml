@@ -1,0 +1,25 @@
+id = "teknologi"
+istilah = "teknologi"
+asal = { istilah = "technology", bahasa = "en" }
+definisi = "Dalam pemakaian filsafat teknologi, kata ini sering dipakai longgar untuk benda teknis, cara kerjanya, dan pengetahuan di baliknya sekaligus. Winner menyoroti betapa kaburnya kata ini dan sendiri memakainya dalam arti yang luas."
+alasan = "Dipertahankan sebagai kata serapan yang sudah mapan. Entri ini terutama berfungsi mengingatkan bahwa \"teknologi\" dan \"teknik\" dipisah dalam sebagian tradisi, tetapi disamakan dalam bahasa Inggris dan sering pula dalam pemakaian Indonesia."
+yang_hilang = "KBBI memisahkan \"teknologi\" dari \"teknik\", tetapi pembagiannya tidak sama dengan pembagian Technik dan Technologie dalam bahasa Jerman, sehingga sebagian perdebatan Eropa sulit dialihkan tanpa catatan."
+ditolak = [
+  { padanan = "ilmu teknik", alasan = "Membatasi pada pengetahuan keinsinyuran dan menyingkirkan benda serta praktiknya." },
+]
+terkait = ["teknik", "artefak", "teknologi-otonom"]
+
+[[rujukan]]
+sumber = "winner-1977"
+status = "belum"
+
+[[rujukan]]
+sumber = "ihde-1990"
+status = "belum"
+
+[kbbi]
+lema = "teknologi"
+status = "ada"
+diperiksa = "2026-11-11"
+bukti = "https://kbbi.kemendikdasmen.go.id/entri/teknologi"
+catatan = "\"Teknologi\" tercatat dengan dua makna: metode ilmiah untuk mencapai tujuan praktis atau ilmu pengetahuan terapan; dan keseluruhan sarana untuk menyediakan barang-barang yang diperlukan bagi kelangsungan dan kenyamanan hidup manusia."

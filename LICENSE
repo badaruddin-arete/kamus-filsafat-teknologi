@@ -1,0 +1,62 @@
+Lisensi ganda (dual licensing)
+Copyright (c) 2026 badaruddin-arete
+
+Proyek ini memakai dua lisensi menurut jenis berkasnya.
+
+  1. Kode perangkat lunak: MIT License (SPDX: MIT)
+     Cakupan: src/, uji/, .github/, dan deno.json
+
+  2. Data leksikon: Creative Commons Attribution 4.0 International (SPDX: CC-BY-4.0)
+     Cakupan: entri/, pustaka/, dan dataset JSON keluaran
+     (kamus-filsafat-teknologi.json)
+
+Berkas di luar kedua cakupan tersebut tidak dilisensikan oleh pernyataan ini dan
+tetap dilindungi hak cipta (all rights reserved).
+
+Bahan pihak ketiga tidak ikut dilisensikan ulang. Ini mencakup definisi KBBI VI
+Daring yang dikutip atau diparafrasakan dekat dalam bidang kbbi.catatan, serta
+karya yang dirujuk di daftar pustaka; semuanya tetap milik pemegang haknya
+masing-masing.
+
+Catatan ilmiah (anjuran, bukan syarat tambahan lisensi): entri berstatus "belum"
+atau "sebagian" belum dicocokkan ke teks sumber dan sebaiknya tidak dikutip
+seolah sudah diperiksa.
+
+================================================================================
+1. MIT License (src/, uji/, .github/, deno.json)
+================================================================================
+
+Copyright (c) 2026 badaruddin-arete
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+2. Creative Commons Attribution 4.0 International (entri/, pustaka/, dataset)
+================================================================================
+
+Data leksikon dilisensikan di bawah CC BY 4.0. Anda boleh membagikan dan
+mengadaptasinya untuk tujuan apa pun, termasuk komersial, selama memberi
+atribusi yang layak, menautkan lisensi, dan menandai perubahan yang dibuat.
+
+Teks hukum lisensi (berlaku sebagai bagian dari pernyataan ini):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Atribusi yang disarankan:
+  badaruddin-arete, Kamus Filsafat Teknologi,
+  https://github.com/badaruddin-arete/kamus-filsafat-teknologi, CC BY 4.0
