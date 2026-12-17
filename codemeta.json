@@ -1,0 +1,21 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Kamus Filsafat Teknologi: Leksikon Kritis dan Audit Pemadanan KBBI VI",
+  "description": "Leksikon kritis istilah filsafat teknologi beserta audit pemadanannya terhadap KBBI VI, dikembangkan dengan TypeScript dan Deno. Cakupan lisensi dibagi menurut jenis berkas. Kode perangkat lunak (src/, uji/, .github/, deno.json) berlisensi MIT. Data leksikon (entri/, pustaka/, dataset JSON keluaran) berlisensi CC BY 4.0. Berkas di luar kedua cakupan tersebut, termasuk README.md dan docs/, tetap dilindungi hak cipta (all rights reserved). Bahan pihak ketiga tidak ikut dilisensikan ulang, yaitu definisi KBBI VI Daring dalam kbbi.catatan serta karya yang dirujuk di daftar pustaka, yang tetap milik pemegang haknya masing-masing.",
+  "author": {
+    "@type": "Person",
+    "givenName": "M.",
+    "familyName": "Badaruddin"
+  },
+  "version": "1.1.0",
+  "dateModified": "2026-12-17",
+  "programmingLanguage": "TypeScript",
+  "runtimePlatform": "Deno",
+  "codeRepository": "https://github.com/badaruddin-arete/kamus-filsafat-teknologi",
+  "identifier": "https://doi.org/10.5281/zenodo.25037165",
+  "license": [
+    "https://spdx.org/licenses/MIT",
+    "https://spdx.org/licenses/CC-BY-4.0"
+  ]
+}

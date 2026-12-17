@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Kamus Filsafat Teknologi: Leksikon Kritis dan Audit Pemadanan KBBI VI"
+message: >-
+  Mohon sitasi karya ini dengan metadata berikut. Kode perangkat lunak (src/, uji/, .github/,
+  deno.json) berlisensi MIT. Data leksikon (entri/, pustaka/, dataset JSON keluaran) berlisensi
+  CC BY 4.0. Berkas di luar kedua cakupan tersebut, termasuk README.md dan docs/, tetap dilindungi
+  hak cipta (all rights reserved). Bahan pihak ketiga, yaitu definisi KBBI VI Daring dalam
+  kbbi.catatan dan karya rujukan, tidak ikut dilisensikan ulang.
+type: software
+authors:
+  - family-names: Badaruddin
+    given-names: "M."
+    alias: badaruddin-arete
+version: "1.1.0"
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/badaruddin-arete/kamus-filsafat-teknologi"
+url: "https://salt-pisces-192.notion.site/Kamus-Filsafat-Teknologi-Leksikon-Kritis-dan-Audit-Pemadanan-KBBI-VI-TypeScript-Deno-41495901f67181f792c8c741de19d2a8"
+doi: "10.5281/zenodo.25037165"
+abstract: >-
+  Leksikon kritis istilah filsafat teknologi beserta audit pemadanannya terhadap KBBI VI,
+  dikembangkan dengan TypeScript dan Deno. Cakupan lisensi dibagi menurut jenis berkas. Kode
+  perangkat lunak (src/, uji/, .github/, deno.json) berlisensi MIT. Data leksikon (entri/,
+  pustaka/, dataset JSON keluaran) berlisensi CC BY 4.0. Berkas di luar kedua cakupan tersebut,
+  termasuk README.md dan docs/, tetap dilindungi hak cipta (all rights reserved). Bahan pihak
+  ketiga tidak ikut dilisensikan ulang, yaitu definisi KBBI VI Daring dalam kbbi.catatan serta
+  karya yang dirujuk di daftar pustaka, yang tetap milik pemegang haknya masing-masing.
